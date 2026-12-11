@@ -1,5 +1,12 @@
 # Jolli CLI
 
+> **The hosted Jolli service was shut down on 10 December 2026.**
+>
+> - **No longer working:** sync, sharing, and publishing — anything that talks to the hosted Jolli service.
+> - **Still working:** local Jolli Memory features — capture, recall, and search — run entirely on your machine and keep working as before.
+>
+> Questions: [support@jolli.ai](mailto:support@jolli.ai).
+
 The `@jolli.ai/cli` package has two main uses:
 
 ## 1. Jolli Memory — automatic AI session summaries
