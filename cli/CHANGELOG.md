@@ -4,7 +4,7 @@
 
 ## 0.99.19
 
-- **The hosted Jolli service has shut down** — as of 10 December 2026, sync, sharing, and publishing no longer work. Local Jolli Memory features — capture, recall, and search — keep working as before. Questions: support@jolli.ai.
+- **The hosted Jolli Dev service is not available** — as of 10 December 2026, sync, sharing, and publishing are not available. Local Jolli Memory features — capture, recall, and search — keep working as before. Questions: support@jolli.ai.
 
 ## 0.99.18
 
