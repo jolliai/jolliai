@@ -1,5 +1,12 @@
 # Jolli CLI
 
+> **The hosted Jolli Dev service is not available as of 10 December 2026.**
+>
+> - **Not available:** sync, sharing, and publishing — anything that talks to the hosted Jolli Dev service.
+> - **Still working:** local Jolli Memory features — capture, recall, and search — run entirely on your machine and keep working as before.
+>
+> Questions: [support@jolli.ai](mailto:support@jolli.ai).
+
 The `@jolli.ai/cli` package has two main uses:
 
 ## 1. Jolli Memory — automatic AI session summaries

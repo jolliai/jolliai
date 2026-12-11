@@ -2,6 +2,10 @@
 
 <!-- Last synced commit: 7093764a | 2026-09-25 -->
 
+## 0.99.19
+
+- **The hosted Jolli Dev service is not available** — as of 10 December 2026, sync, sharing, and publishing are not available. Local Jolli Memory features — capture, recall, and search — keep working as before. Questions: support@jolli.ai.
+
 ## 0.99.18
 
 - **Signing in goes to Jolli's new address** — `jolli auth login` now opens `auth.jollidev.com` by default, and a key saved from the old `jolli.ai` address, which can no longer sign you in, is set aside so you are asked to sign in again instead of every sync and summary failing. If you had Jolli set as your AI provider, it is cleared along with the key until you sign back in. `JOLLI_URL` still overrides the default.
