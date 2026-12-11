@@ -341,7 +341,7 @@
 		"copy:codicons": "node ./scripts/copy-codicons.mjs"
 	},
 	"dependencies": {
-		"minimatch": "^10.2.4",
+		"minimatch": "^11.0.10",
 		"open": "^11.0.0",
 		"@vscode/codicons": "^0.0.45"
 	},
